@@ -1,0 +1,41 @@
+<svg width="450" height="196" viewBox="0 0 450 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="25" y="58" width="400" height="10" rx="5" />
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
+    .lang { font: 500 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .pct { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+  </style>
+  <rect x="0.5" y="0.5" width="449" height="195" rx="8" fill="#0d1117" stroke="#30363d" />
+  <text x="25" y="38" class="title">Top Languages</text>
+  <g clip-path="url(#bar-clip)">
+    <rect x="25.0" y="58" width="196.8" height="10" fill="#3178c6" />
+    <rect x="221.8" y="58" width="115.3" height="10" fill="#3572A5" />
+    <rect x="337.1" y="58" width="35.5" height="10" fill="#e34c26" />
+    <rect x="372.6" y="58" width="32.7" height="10" fill="#f1e05a" />
+    <rect x="405.3" y="58" width="19.7" height="10" fill="#663399" />
+  </g>
+  
+      <circle cx="30" cy="92" r="5" fill="#3178c6" />
+      <text x="43" y="96" class="lang">TypeScript <tspan class="pct">49.2%</tspan></text>
+    
+  
+      <circle cx="235" cy="92" r="5" fill="#3572A5" />
+      <text x="248" y="96" class="lang">Python <tspan class="pct">28.8%</tspan></text>
+    
+  
+      <circle cx="30" cy="120" r="5" fill="#e34c26" />
+      <text x="43" y="124" class="lang">HTML <tspan class="pct">8.9%</tspan></text>
+    
+  
+      <circle cx="235" cy="120" r="5" fill="#f1e05a" />
+      <text x="248" y="124" class="lang">JavaScript <tspan class="pct">8.2%</tspan></text>
+    
+  
+      <circle cx="30" cy="148" r="5" fill="#663399" />
+      <text x="43" y="152" class="lang">CSS <tspan class="pct">4.9%</tspan></text>
+    
+</svg>
