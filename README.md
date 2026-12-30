@@ -25,14 +25,16 @@
 ###
 
 ## 📊My Stats:
-<div align="left">
- <!-- <img src="https://github-readme-stats.vercel.app/api?username=jameelaaaa&show_icons=true&theme=tokyonight&title_color=008080&icon_color=008080&hide_border=true&count_private=true" height="175" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jameelaaaa&theme=tokyonight&title_color=008080&hide_border=true&layout=compact" height="175" alt="Top Languages"/> -->
+![GitHub Stats](./assets/stats.svg)
+![Github_Languages](./assets/languages.svg)
+<!-- <div align="left">
+ <img src="https://github-readme-stats.vercel.app/api?username=jameelaaaa&show_icons=true&theme=tokyonight&title_color=008080&icon_color=008080&hide_border=true&count_private=true" height="175" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jameelaaaa&theme=tokyonight&title_color=008080&hide_border=true&layout=compact" height="175" alt="Top Languages"/>
   <img src="https://ghstats.dev/api/card?username=jameelaaaa" alt="GitHub Stats Card" />
   <div>
     <img src="https://ghstats.dev/api/langs?username=jameelaaaa" alt="Top Languages" />
   </div>
-</div>
+</div> -->
 
 <div align="center">
   <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
@@ -101,10 +103,11 @@
 ###
 
 ## <div align="left">📈Activity Graph:</div>
+![Contribution Graph](./assets/graph.svg)
 
-<div align="center">
+<!-- <div align="center">
   <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=jameelaaaa&theme=react-dark&color=008080&line=008080&point=008080&hide_border=true" />
-</div>
+</div> -->
 
 <div align="center">
   <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
